@@ -1,0 +1,6 @@
+{
+  "name": "ScrollSnap",
+  "description": "Capture seamless scrolling long screenshots with floating controls, auto-scroll, seam stitching, crop editor, and offline ML Kit OCR text extraction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

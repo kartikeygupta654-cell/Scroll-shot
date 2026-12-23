@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ScrollSnap</string>
+    <string name="accessibility_service_label">ScrollSnap Auto-Scroll</string>
+    <string name="accessibility_service_description">Dispatches vertical swipe gestures only when you tap Auto-Scroll on the floating capture bar, enabling seamless long screenshots of any app or webpage. ScrollSnap does not read screen content or personal data through Accessibility.</string>
+
+    <!-- Navigation -->
+    <string name="nav_capture">Capture</string>
+    <string name="nav_gallery">Library</string>
+    <string name="nav_setup">Permissions</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Screen Capture Service</string>
+    <string name="notif_channel_desc">Shown while ScrollSnap is capturing a scrolling screenshot.</string>
+    <string name="notif_capture_title">ScrollSnap is ready to capture</string>
+    <string name="notif_capture_active">Capturing frame %1$d — tap floating bar to finish</string>
+    <string name="notif_capture_stitching">Stitching %1$d frames…</string>
+    <string name="notif_action_stop">Stop &amp; Stitch</string>
+    <string name="notif_action_cancel">Cancel</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Long screenshots,\nstitched seamlessly.</string>
+    <string name="onboarding_subtitle">Capture any app or webpage, auto-scroll hands-free, crop duplicate seams, and search extracted text offline.</string>
+    <string name="onboarding_step_overlay_title">Floating Overlay</string>
+    <string name="onboarding_step_overlay_desc">Shows the compact Auto, Step, Stitch &amp; Cancel toolbar above other apps.</string>
+    <string name="onboarding_step_accessibility_title">Auto-Scroll Gesture</string>
+    <string name="onboarding_step_accessibility_desc">Performs steady swipe-up gestures only while auto-scroll capture is active.</string>
+    <string name="onboarding_step_projection_title">Screen Capture</string>
+    <string name="onboarding_step_projection_desc">System permission requested each time you launch a capture session.</string>
+    <string name="onboarding_step_notifications_title">Capture Controls Notification</string>
+    <string name="onboarding_step_notifications_desc">Keeps the capture service visible with quick Stop &amp; Cancel actions.</string>
+    <string name="onboarding_action_grant">Grant</string>
+    <string name="onboarding_action_ready">Granted</string>
+    <string name="onboarding_action_continue">Open Studio</string>
+    <string name="onboarding_action_skip">Skip for now</string>
+    <string name="onboarding_action_test_prompt">Request</string>
+
+    <!-- Hub -->
+    <string name="hub_start_capture">Start Capture Session</string>
+    <string name="hub_start_subtitle">Minimizes app &amp; shows floating toolbar</string>
+    <string name="hub_settings_title">Capture Settings</string>
+    <string name="hub_scroll_interval">Scroll Interval</string>
+    <string name="hub_scroll_distance">Scroll Distance</string>
+    <string name="hub_header_crop">Sticky Header Crop</string>
+    <string name="hub_footer_crop">Sticky Footer Crop</string>
+    <string name="hub_max_frames">Max Frames</string>
+    <string name="hub_auto_ocr">Auto-Extract Text (OCR)</string>
+    <string name="hub_auto_ocr_desc">Index text offline with ML Kit after stitching</string>
+    <string name="hub_recent_captures">Recent Stitches</string>
+    <string name="hub_see_all">See all</string>
+    <string name="hub_setup_banner_title">Permissions needed for full capture</string>
+    <string name="hub_setup_banner_desc">Tap to review Overlay, Accessibility, and notification access.</string>
+    <string name="hub_processing_title">Stitching your long screenshot…</string>
+    <string name="hub_processing_ocr">Extracting searchable text…</string>
+
+    <!-- Overlay -->
+    <string name="overlay_auto">Auto</string>
+    <string name="overlay_pause">Pause</string>
+    <string name="overlay_step">Step</string>
+    <string name="overlay_stitch">Stitch</string>
+    <string name="overlay_cancel">Cancel</string>
+    <string name="overlay_status_ready">Ready</string>
+    <string name="overlay_status_auto">Scrolling</string>
+    <string name="overlay_status_end">End reached</string>
+
+    <!-- Gallery -->
+    <string name="gallery_title">Library</string>
+    <string name="gallery_search_hint">Search titles or OCR text…</string>
+    <string name="gallery_empty_title">No long screenshots yet</string>
+    <string name="gallery_empty_desc">Start a capture session to stitch scrolling pages into sharp, searchable strips.</string>
+    <string name="gallery_no_search_results">No matches found</string>
+    <string name="gallery_no_search_desc">Try another word or extract OCR text from your saved pages.</string>
+
+    <!-- Editor -->
+    <string name="editor_tab_preview">Preview</string>
+    <string name="editor_tab_text">OCR Text</string>
+    <string name="editor_action_crop">Crop</string>
+    <string name="editor_action_apply_crop">Apply Crop</string>
+    <string name="editor_action_save">Save</string>
+    <string name="editor_action_share">Share</string>
+    <string name="editor_action_delete">Delete</string>
+    <string name="editor_action_copy_all">Copy All</string>
+    <string name="editor_action_share_text">Share Text</string>
+    <string name="editor_action_run_ocr">Extract Text</string>
+    <string name="editor_action_rerun_ocr">Re-scan OCR</string>
+    <string name="editor_ocr_empty">No text extracted yet. Tap Extract Text to scan this screenshot offline using ML Kit.</string>
+    <string name="editor_ocr_none_found">No readable text was detected in this image.</string>
+    <string name="editor_ocr_search_hint">Find in extracted text…</string>
+    <string name="editor_saved_toast">Saved to Pictures/ScrollSnap</string>
+    <string name="editor_copied_toast">Copied to clipboard</string>
+    <string name="editor_crop_applied">Crop applied</string>
+    <string name="editor_delete_title">Delete screenshot?</string>
+    <string name="editor_delete_desc">This removes the stitched file and indexed OCR text from your ScrollSnap library.</string>
+    <string name="editor_cancel">Cancel</string>
+    <string name="editor_rename_title">Rename capture</string>
+    <string name="editor_rename_confirm">Rename</string>
+
+    <!-- Accessibility content descriptions -->
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_zoom_toggle">Toggle zoom fit</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_rename">Rename capture</string>
+    <string name="cd_copy_block">Copy text block</string>
+    <string name="cd_hero_illustration">Illustration of smartphone frames aligning vertically into a stitched screenshot</string>
+    <string name="cd_empty_illustration">Illustration of a vertical filmstrip representing captured screenshots</string>
+    <string name="cd_stitched_preview">Stitched long screenshot preview</string>
+</resources>
